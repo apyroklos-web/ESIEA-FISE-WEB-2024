@@ -4,7 +4,7 @@ include_once 'service.php';
 
 function dbConnect(){
     try{
-        $pdo = new PDO('mysql:host=localhost;dbname=siea_web', 'root', '');
+        $pdo = new PDO('mysql:host=localhost;dbname=esiea_web', 'root', '');
         $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
         return $pdo;
     }catch(Exception $e){
